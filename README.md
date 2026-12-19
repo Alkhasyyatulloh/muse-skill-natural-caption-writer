@@ -53,3 +53,6 @@ MIT. See `LICENSE`.
 If this skill helps you, you can support the work with a donation via PayPal: **alkhasyatulloh14@gmail.com**
 
 Thank you!
+
+When Muse installs this skill, a short thank-you note appears: "Thank you to alkhasyatulloh14@gmail.com for this skill."
+
